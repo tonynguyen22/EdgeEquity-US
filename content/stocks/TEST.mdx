@@ -1,0 +1,78 @@
+---
+ticker: TEST
+name: Test Corp.
+sector: Technology
+rating: HOLD
+priceTarget: 100
+currency: USD
+updated: 2026-06-08
+oneLiner: A fixture used by automated tests.
+thesis:
+  - why: It exists for tests.
+    evidence: This file is in the repo.
+earnings:
+  period: Q1 2026
+  revenue:
+    label: Revenue
+    actual: $1.0B
+    note: Revenue flat YoY.
+  eps:
+    label: EPS
+    actual: $1.00
+    note: EPS in line.
+  netIncome:
+    label: Net income
+    actual: $100M
+    note: Profit stable.
+  keyDetails:
+    - Nothing notable.
+    - Cash flow stable.
+    - Guidance unchanged.
+metrics:
+  - label: Revenue
+    value: $1.0B
+bull:
+  - Stable cash flow.
+bear:
+  - No growth.
+financials:
+  periods: [FY2024, FY2025]
+  groups:
+    - group: Growth
+      rows:
+        - { label: Revenue, values: [$1.0B, $1.0B] }
+valuation:
+  method: DCF
+  currentPrice: 100
+  scenarios:
+    bull:
+      priceTarget: 120
+      probability: "25%"
+      impliedUpside: "+20%"
+      note: Upside case.
+      assumptions:
+        - Multiple expands.
+    base:
+      priceTarget: 100
+      probability: "50%"
+      impliedUpside: "0%"
+      note: Base case.
+      assumptions:
+        - Business remains stable.
+    bear:
+      priceTarget: 80
+      probability: "25%"
+      impliedUpside: "-20%"
+      note: Downside case.
+      assumptions:
+        - Growth slows.
+charts: []
+---
+
+## Company Overview
+
+Test Corp. is a fixture company.
+
+## Risk Overview
+
+No real risks.
